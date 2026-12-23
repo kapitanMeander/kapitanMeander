@@ -24,10 +24,10 @@ Medical Computer Science at AGH University of Kraków, year 2
 ### 🔬 Homelab: networks, security, AI
 Every week I run one experiment and write down what worked and what didn't.
 Setup: 2 × Raspberry Pi 5 (8 GB), a switch and a Linux laptop.
-| Stage | When | Status |
-|---|---|---|
-| 🌐 Linux & networks | Jan – mid-Feb 2027 | 🟡 in progress |
-| 🛡️ Defence & helpdesk | mid-Feb – Mar 2027 | ⚪ planned |
-| 🤖 AI for security | Apr 2027 | ⚪ planned |
+| Stage | Status |
+|---|---|
+| 🌐 Linux & networks | 🟡 in progress |
+| 🛡️ Defence & helpdesk | ⚪ planned |
+| 🤖 AI for security | ⚪ planned |
 ### 🎯 Looking for
 Junior or intern roles in IT support, networking or security.
